@@ -1,95 +1,44 @@
-<h1 align="center">Hi 👋, I'm Jerome Nabil</h1>
-<h3 align="center">Software Engineer | Computer Science student</h3>
+<div align="center">
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Jerome Nabil - computer science student at Cairo University, software engineer" width="880">
+</picture>
 
-## 🚀 About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" alt="Stack: TypeScript, JavaScript, Python, C++, C#, React, Node.js, ASP.NET" width="880">
+</picture>
 
-🎓 Third-Year Computer Science student at Cairo University with experience in C++, C#, Java, Python, ASP.NET Core, SQL, web development, and problem solving. Interested in Backend Engineering, Software Development, and AI/ML applications.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="145 contributions, 13 public repos, on GitHub since 2024" width="880">
+</picture>
 
-💻 Passionate about:
-- Backend Development
-- Software Engineering
-- Artificial Intelligence & Machine Learning
-- Database Systems
-- Problem Solving & Algorithms
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">
+  <img src="assets/langs-light.svg" alt="Languages by code: C# 48.7%, HTML 14.4%, TypeScript 13.1%, C++ 11.2%, Python 6.4%, JavaScript 3.6%, CSS 2.6%" width="880">
+</picture>
 
-🌱 Currently learning:
-- ASP.NET Core
-- Machine Learning
-- System Design
-- Cloud & DevOps Fundamentals
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg">
+  <img src="assets/heatmap-light.svg" alt="Contribution grid for the last 12 months" width="880">
+</picture>
 
-🔍 Looking for:
-- Backend Engineering Internships
-- Software Engineering Internships
-- AI/ML Internships
-- Software Development Opportunities
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg">
+  <img src="assets/projects-light.svg" alt="Projects: MMDB, mmdb-backend, mmdb-frontend, Online-Food-Ordering-System, S7_Jerome_Blog, MyPortfolio, neetcode-submissions" width="880">
+</picture>
 
----
+**Third-year computer science student at Cairo University.** I build backends and I am learning AI/ML.
+Right now: **[MMDB](https://github.com/jero2410/MMDB)** - a movie database app with NestJS, TypeORM and PostgreSQL on the back and React 19 + Vite on the front.
+Also working through ASP.NET Core, machine learning and system design. Looking for a backend / software engineering internship.
 
-## 🛠️ Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Always building, always learning" width="880">
+</picture>
 
-### Languages
+[GitHub](https://github.com/jero2410) · [LinkedIn](https://www.linkedin.com/in/jeromenabil/) · [Repositories](https://github.com/jero2410?tab=repositories)
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver)
-
-### Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery)
-![AJAX](https://img.shields.io/badge/AJAX-00599C?style=for-the-badge)
-
-
-### Backend & Databases
-
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-
-### Microsoft Power Platform
-
-![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio)
-
----
-
-## 🏆 Competitive Programming & Problem Solving
-
-- Strong background in Data Structures and Algorithms
-- Experience solving algorithmic and mathematical programming challenges
-- Focus on writing efficient and optimized solutions in C++
-
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/jeromenabil/" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" alt="linkedin" height="30" width="40" />
-</a>
-<a href="https://github.com/jero2410" target="blank">
-<img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" alt="github" height="30" width="40" />
-</a>
-</p>
-
-📧 Feel free to connect and collaborate on software engineering, backend development, and AI projects.
-
----
-
-⭐ Always learning, building, and improving.
+</div>
